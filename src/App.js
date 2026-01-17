@@ -58,7 +58,7 @@ function App() {
   return (
     <Router>
       <div className="app">
-        <Header cartCount={cartItems.length} />
+        <Header cartCount={cartItems.length} onDishSearch={(query) => console.log('Searching for:', query)} />
         <main className="main-content">
           <Routes>
             <Route path="/" element={<Home />} />

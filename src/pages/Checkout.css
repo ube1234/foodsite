@@ -199,19 +199,215 @@
 }
 
 @media (max-width: 768px) {
+  .checkout-container {
+    padding: 20px 15px;
+  }
+
+  .checkout-content h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
   .checkout-form {
     padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .checkout-form section {
+    margin-bottom: 20px;
+  }
+
+  .checkout-form h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
   }
 
   .form-row {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
 
   .form-row input {
+    margin-bottom: 12px;
+  }
+
+  .checkout-form input,
+  .checkout-form textarea {
+    padding: 10px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    min-height: 40px;
+  }
+
+  .checkout-form textarea {
+    min-height: 80px;
+  }
+
+  .place-order-btn {
+    padding: 12px;
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .order-summary {
+    padding: 20px;
+  }
+
+  .order-summary h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+  }
+
+  .summary-items {
+    max-height: 250px;
+  }
+
+  .item-name {
+    font-size: 13px;
+  }
+
+  .summary-row {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .summary-row.total {
+    font-size: 15px;
+    padding-top: 8px;
+    margin-top: 8px;
+  }
+
+  .success-message {
+    padding: 40px 25px;
+    margin: 50px auto;
+  }
+
+  .success-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 40px;
+  }
+
+  .success-message h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .success-message p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkout-container {
+    padding: 15px 12px;
+  }
+
+  .checkout-content h1 {
+    font-size: 20px;
     margin-bottom: 15px;
   }
 
-  .checkout-form section h3 {
+  .checkout-form {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .checkout-form section {
+    margin-bottom: 15px;
+  }
+
+  .checkout-form h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+  }
+
+  .form-row {
+    gap: 10px;
+  }
+
+  .form-row input {
+    margin-bottom: 10px;
+  }
+
+  .checkout-form input,
+  .checkout-form textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .checkout-form input::placeholder,
+  .checkout-form textarea::placeholder {
+    font-size: 13px;
+  }
+
+  .place-order-btn {
+    padding: 12px;
+    font-size: 15px;
+    min-height: 40px;
+  }
+
+  .order-summary {
+    padding: 15px;
+  }
+
+  .order-summary h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+  }
+
+  .summary-items {
+    max-height: 200px;
+    padding-right: 8px;
+  }
+
+  .summary-item {
+    padding: 8px 0;
+  }
+
+  .item-name {
+    font-size: 12px;
+  }
+
+  .item-amount {
+    font-size: 13px;
+  }
+
+  .summary-row {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  .summary-row.total {
+    font-size: 14px;
+    padding-top: 6px;
+    margin-top: 6px;
+  }
+
+  .success-message {
+    padding: 30px 20px;
+    margin: 30px auto;
+  }
+
+  .success-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 32px;
+    margin-bottom: 15px;
+  }
+
+  .success-message h2 {
     font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .success-message p {
+    font-size: 13px;
+    margin: 8px 0;
   }
 }

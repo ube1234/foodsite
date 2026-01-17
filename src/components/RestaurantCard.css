@@ -87,3 +87,74 @@
   color: #95a5a6;
   font-size: 13px;
 }
+
+@media (max-width: 768px) {
+  .restaurant-image {
+    height: 150px;
+  }
+
+  .restaurant-info {
+    padding: 12px;
+  }
+
+  .restaurant-info h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .cuisine {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .restaurant-meta {
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  .location {
+    font-size: 12px;
+  }
+
+  .offer-badge {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .restaurant-image {
+    height: 120px;
+  }
+
+  .restaurant-info {
+    padding: 10px;
+  }
+
+  .restaurant-info h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+
+  .cuisine {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  .restaurant-meta {
+    gap: 8px;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+
+  .location {
+    font-size: 11px;
+  }
+
+  .offer-badge {
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+}

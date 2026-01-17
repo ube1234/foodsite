@@ -25,6 +25,8 @@
   color: #2c3e50;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   transition: background 0.3s;
+  min-width: 44px;
+  min-height: 44px;
 }
 
 .back-btn:hover {
@@ -345,17 +347,38 @@
 }
 
 @media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
   .restaurant-header {
     height: 250px;
+  }
+
+  .back-btn {
+    top: 15px;
+    left: 15px;
+    padding: 8px 12px;
+    font-size: 14px;
+    min-height: 40px;
+  }
+
+  .restaurant-info {
+    padding: 20px 0;
   }
 
   .restaurant-info h1 {
     font-size: 24px;
   }
 
+  .cuisine {
+    font-size: 15px;
+  }
+
   .info-meta {
-    flex-direction: column;
-    gap: 10px;
+    gap: 15px;
+    font-size: 14px;
+    flex-wrap: wrap;
   }
 
   .specials-grid,
@@ -364,12 +387,191 @@
     gap: 15px;
   }
 
+  .special-card img,
+  .combo-card img {
+    height: 150px;
+  }
+
+  .special-info,
+  .combo-info {
+    padding: 12px;
+  }
+
+  .special-info h4,
+  .combo-info h4 {
+    font-size: 15px;
+  }
+
+  .special-card .add-btn,
+  .combo-card .add-btn {
+    padding: 10px;
+    font-size: 14px;
+    min-height: 40px;
+  }
+
+  .specials-section,
+  .combos-section {
+    padding: 30px 0;
+  }
+
+  .specials-section h2,
+  .combos-section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .menu-section {
+    padding: 30px 0;
+  }
+
+  .menu-section h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
   .category-tabs {
+    gap: 8px;
     margin-bottom: 20px;
   }
 
   .category-tab {
-    padding: 8px 16px;
-    font-size: 14px;
+    padding: 8px 14px;
+    font-size: 13px;
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .restaurant-header {
+    height: 180px;
+  }
+
+  .back-btn {
+    top: 10px;
+    left: 10px;
+    padding: 6px 10px;
+    font-size: 13px;
+    min-height: 36px;
+  }
+
+  .restaurant-info {
+    padding: 12px 0;
+  }
+
+  .restaurant-info h1 {
+    font-size: 18px;
+    word-break: break-word;
+  }
+
+  .cuisine {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .info-meta {
+    gap: 8px;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+
+  .info-meta span {
+    white-space: nowrap;
+  }
+
+  .specials-grid,
+  .combos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .special-card img,
+  .combo-card img {
+    height: 120px;
+  }
+
+  .special-info,
+  .combo-info {
+    padding: 10px;
+  }
+
+  .special-info h4,
+  .combo-info h4 {
+    font-size: 13px;
+  }
+
+  .special-info p {
+    font-size: 12px;
+    min-height: 30px;
+  }
+
+  .combo-desc {
+    font-size: 12px;
+  }
+
+  .item-tag {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+
+  .discount-badge {
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    font-size: 11px;
+  }
+
+  .special-card .add-btn,
+  .combo-card .add-btn {
+    padding: 8px;
+    font-size: 12px;
+    min-height: 36px;
+  }
+
+  .specials-section,
+  .combos-section {
+    padding: 15px 0;
+  }
+
+  .specials-section h2,
+  .combos-section h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .menu-section {
+    padding: 15px 0;
+  }
+
+  .menu-section h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .category-tabs {
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .category-tab {
+    padding: 6px 10px;
+    font-size: 12px;
+    min-height: 36px;
+  }
+
+  .price-section {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .discounted-price {
+    font-size: 16px;
+  }
+
+  .original-price {
+    font-size: 13px;
   }
 }
